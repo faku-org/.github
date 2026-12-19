@@ -8,7 +8,7 @@
 
   <br />
 
-  [![GitHub](https://img.shields.io/badge/GitHub-fakuuy-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/fakuuy)
+  [![GitHub](https://img.shields.io/badge/GitHub-fakusys-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/fakusys)
   [![Hecho en Uruguay](https://img.shields.io/badge/Hecho_en-Uruguay-1A6FD4?style=flat-square)](https://github.com/faku-org)
 
 </div>
